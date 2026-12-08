@@ -49,13 +49,13 @@ main {
 }
 
 h2 {
-  color: #220202;
-  border-bottom: 2px solid #e0d4e6;
+  color: #4a0000;
+  border-bottom: 2px solid #7a1717;
   padding-bottom: 4px;
 }
 
 a {
-  color: #220202;
+  color: #4a0000;
 }
 
 /* ---------- The profile box on the homepage ---------- */
@@ -97,6 +97,6 @@ th {
 footer {
   text-align: center;
   font-size: 0.9em;
-  color: #777;
+  color: #581010;
   padding: 20px;
 }

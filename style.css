@@ -16,11 +16,33 @@ header {
   background-color: #6b0000;   /* plum */
   color: white;
   padding: 20px 40px;
+  display: grid;
+  grid-template-columns: 1fr auto;  
+  align-items: center;
+  gap: 1rem;
 }
 
 header h1 {
   margin: 0;
   font-size: 1.8em;
+}
+
+/* links sit side by side */
+header nav ul {
+  display: grid;
+  grid-auto-flow: column;  
+  gap: 1.5rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+/* stack on small screens */
+@media (max-width: 600px) {
+  header {
+    grid-template-columns: 1fr;
+    justify-items: center;
+  }
 }
 
 nav ul {
@@ -100,3 +122,7 @@ footer {
   color: #581010;
   padding: 20px;
 }
+
+
+
+
